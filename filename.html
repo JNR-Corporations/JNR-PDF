@@ -332,12 +332,12 @@
   <script id="jnr-release-manifest" type="application/json">
     {
       "packageName": "com.example.jnr_pdf_studio",
-      "versionName": "1.0.9",
-      "versionCode": 10,
-      "apkUrl": "https://github.com/JNR-Corporations/JNR-PDF/releases/download/jnr_app/app-x86_64-release.apk",
-      "sha256": "2a2f66a393afeab76accf95af254ee911a1e51ec5b4d9c486296ec308b33dec6",
-      "publishedAt": "2026-11-29",
-      "changelog": "🚀 JNR PDF Studio v1.0.9 Production Release:\n• Removed drawer from PDF Viewer for completely clean, distraction-free reading\n• Replaced bottom nav Merge tab with direct Web Studio Browser launch button\n• Redesigned JNR App Drawer with categorized sections, plum-crimson gradient, and online/on-device badges\n• Multi-color glowing sparkle particle shower on App Update Installation screen\n• Flexible update verification allowing seamless installation of valid package builds"
+      "versionName": "1.1.0",
+      "versionCode": 11,
+      "apkUrl": "https://github.com/JNR-Corporations/JNR-PDF/releases/download/jnr_app/app-arm64-v8a-release.apk",
+      "sha256": "449d4841262a10036a375935001e5159dba0339ddc71fccd401507f6a7e7fc01",
+      "publishedAt": "2026-12-01",
+      "changelog": "🚀 JNR PDF Studio v1.1.0 Major Stable Release:\n• Custom In-App Package Installer UI with real-time download speed HUD & sparkle shower\n• Automatic permission handling for 'Install unknown apps' (canRequestPackageInstalls)\n• Immediate post-install app relaunch trigger\n• Universal Android App Links & custom scheme deep links\n• Automatic background storage & cache auto-pruner keeping temp data < 15 MB"
     }
   </script>
 </head>
@@ -433,20 +433,20 @@
       <div class="builder-form">
         <p>Use this form when publishing a new APK to Vercel to generate the exact HTML script tag for <code>filename.html</code>:</p>
         <div>
-          <label for="in-version">Version Name (e.g., 1.0.9)</label>
-          <input type="text" id="in-version" value="1.0.9">
+          <label for="in-version">Version Name (e.g., 1.1.0)</label>
+          <input type="text" id="in-version" value="1.1.0">
         </div>
         <div>
-          <label for="in-build">Version Code (e.g., 10)</label>
-          <input type="number" id="in-build" value="10">
+          <label for="in-build">Version Code (e.g., 11)</label>
+          <input type="number" id="in-build" value="11">
         </div>
         <div>
           <label for="in-url">APK Download URL</label>
-          <input type="text" id="in-url" value="https://github.com/JNR-Corporations/jnr-store/releases/download/v1.0.9/jnr-pdf-studio-1.0.9.apk">
+          <input type="text" id="in-url" value="https://github.com/JNR-Corporations/jnr-store/releases/download/v1.1.0/jnr-pdf-studio-1.1.0.apk">
         </div>
         <div>
           <label for="in-sha">SHA-256 Digest (run <code>sha256sum your-app.apk</code>)</label>
-          <input type="text" id="in-sha" value="2a2f66a393afeab76accf95af254ee911a1e51ec5b4d9c486296ec308b33dec6">
+          <input type="text" id="in-sha" value="449d4841262a10036a375935001e5159dba0339ddc71fccd401507f6a7e7fc01">
         </div>
         <div>
           <label for="in-notes">Changelog / What's New</label>
