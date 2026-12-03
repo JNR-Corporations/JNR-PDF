@@ -10,20 +10,22 @@
   <style>
     :root {
       color-scheme: light dark;
-      --accent: #e73552;
-      --accent-strong: #c91f40;
-      --accent-soft: rgba(231, 53, 82, .10);
-      --page: #f7f6f7;
-      --surface: #ffffff;
-      --surface-2: #f4f1f2;
-      --surface-3: #fbf1f3;
-      --text: #21191c;
-      --muted: #786d72;
-      --line: #eee6e9;
-      --success: #16865f;
-      --success-bg: rgba(22, 134, 95, .10);
-      --shadow: 0 14px 38px rgba(42, 18, 26, .07);
-      --shadow-button: 0 8px 20px rgba(211, 38, 72, .23);
+      --accent: #CF2639;
+      --accent-coral: #F54927;
+      --accent-strong: #B6193A;
+      --accent-soft: rgba(207, 38, 57, 0.08);
+      --page: #FDF9FA;
+      --page-glow: rgba(207, 38, 57, 0.05);
+      --surface: #FFFFFF;
+      --surface-2: #FFF0F3;
+      --surface-3: #FFE5EB;
+      --text: #1F1418;
+      --muted: #7A6B71;
+      --line: #F3E1E5;
+      --success: #10B981;
+      --success-bg: rgba(16, 185, 129, 0.10);
+      --shadow: 0 14px 38px rgba(31, 20, 24, 0.06);
+      --shadow-button: 0 10px 24px rgba(207, 38, 57, 0.28);
       --radius-xl: 28px;
       --radius-lg: 22px;
       --radius-md: 16px;
@@ -35,21 +37,61 @@
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --accent: #ff5572;
-        --accent-strong: #ec3e60;
-        --accent-soft: rgba(255, 85, 114, .13);
-        --page: #101013;
-        --surface: #1a191e;
-        --surface-2: #242228;
-        --surface-3: #2a1c22;
-        --text: #f7f1f3;
-        --muted: #b6a8ae;
-        --line: #353036;
-        --success: #65d6a8;
-        --success-bg: rgba(56, 190, 135, .12);
-        --shadow: 0 16px 42px rgba(0, 0, 0, .24);
-        --shadow-button: 0 9px 24px rgba(175, 28, 59, .25);
+        --accent: #F54927;
+        --accent-coral: #FF526C;
+        --accent-strong: #CF2639;
+        --accent-soft: rgba(245, 73, 39, 0.14);
+        --page: #0F0A0C;
+        --page-glow: rgba(207, 38, 57, 0.14);
+        --surface: #1B1115;
+        --surface-2: #24181D;
+        --surface-3: #2A1B22;
+        --text: #FDF9FA;
+        --muted: #A19398;
+        --line: #38232A;
+        --success: #34D399;
+        --success-bg: rgba(52, 211, 153, 0.12);
+        --shadow: 0 16px 42px rgba(0, 0, 0, 0.40);
+        --shadow-button: 0 10px 26px rgba(207, 38, 57, 0.40);
       }
+    }
+
+    html.dark-theme {
+      --accent: #F54927;
+      --accent-coral: #FF526C;
+      --accent-strong: #CF2639;
+      --accent-soft: rgba(245, 73, 39, 0.14);
+      --page: #0F0A0C;
+      --page-glow: rgba(207, 38, 57, 0.14);
+      --surface: #1B1115;
+      --surface-2: #24181D;
+      --surface-3: #2A1B22;
+      --text: #FDF9FA;
+      --muted: #A19398;
+      --line: #38232A;
+      --success: #34D399;
+      --success-bg: rgba(52, 211, 153, 0.12);
+      --shadow: 0 16px 42px rgba(0, 0, 0, 0.40);
+      --shadow-button: 0 10px 26px rgba(207, 38, 57, 0.40);
+    }
+
+    html.light-theme {
+      --accent: #CF2639;
+      --accent-coral: #F54927;
+      --accent-strong: #B6193A;
+      --accent-soft: rgba(207, 38, 57, 0.08);
+      --page: #FDF9FA;
+      --page-glow: rgba(207, 38, 57, 0.05);
+      --surface: #FFFFFF;
+      --surface-2: #FFF0F3;
+      --surface-3: #FFE5EB;
+      --text: #1F1418;
+      --muted: #7A6B71;
+      --line: #F3E1E5;
+      --success: #10B981;
+      --success-bg: rgba(16, 185, 129, 0.10);
+      --shadow: 0 14px 38px rgba(31, 20, 24, 0.06);
+      --shadow-button: 0 10px 24px rgba(207, 38, 57, 0.28);
     }
 
     * { box-sizing: border-box; }
@@ -332,12 +374,12 @@
   <script id="jnr-release-manifest" type="application/json">
     {
       "packageName": "com.example.jnr_pdf_studio",
-      "versionName": "1.1.0",
-      "versionCode": 11,
-      "apkUrl": "https://github.com/JNR-Corporations/JNR-PDF/releases/download/jnr_app/app-arm64-v8a-release.apk",
-      "sha256": "449d4841262a10036a375935001e5159dba0339ddc71fccd401507f6a7e7fc01",
+      "versionName": "1.1.1",
+      "versionCode": 12,
+      "apkUrl": "https://github.com/JNR-Corporations/JNR-PDF/releases/download/jnr_app/jnr-pdfs-v1.1.1.apk",
+      "sha256": "24852c42443e18286a2983ac5168c34e93790aadb4e794116a444c30ac49a59d",
       "publishedAt": "2026-12-01",
-      "changelog": "🚀 JNR PDF Studio v1.1.0 Major Stable Release:\n• Custom In-App Package Installer UI with real-time download speed HUD & sparkle shower\n• Automatic permission handling for 'Install unknown apps' (canRequestPackageInstalls)\n• Immediate post-install app relaunch trigger\n• Universal Android App Links & custom scheme deep links\n• Automatic background storage & cache auto-pruner keeping temp data < 15 MB"
+      "changelog": "🚀 JNR PDF Studio v1.1.1 Stable Performance Release:\n• Upgraded app version to v1.1.1 (Build 12)\n• Real-time Android Status Bar Notification push on PDF creation & export\n• Ultra-responsive animated bottom navigation dock with scale feedback\n• Complete removal of legacy telemetry & analytics for zero background battery drain\n• 100% Local Notification Red Dot badge management\n• Split per-ABI release size optimization (~37.0 MB)"
     }
   </script>
 </head>
@@ -384,11 +426,11 @@
       <div class="info-grid">
         <div class="info-item">
           <span class="info-label">Latest Version</span>
-          <strong class="info-value" id="version">v1.0.6</strong>
+          <strong class="info-value" id="version">v1.1.1</strong>
         </div>
         <div class="info-item">
           <span class="info-label">Build Code</span>
-          <strong class="info-value" id="build">7</strong>
+          <strong class="info-value" id="build">12</strong>
         </div>
         <div class="info-item">
           <span class="info-label">Release Date</span>
@@ -433,20 +475,20 @@
       <div class="builder-form">
         <p>Use this form when publishing a new APK to Vercel to generate the exact HTML script tag for <code>filename.html</code>:</p>
         <div>
-          <label for="in-version">Version Name (e.g., 1.1.0)</label>
-          <input type="text" id="in-version" value="1.1.0">
+          <label for="in-version">Version Name (e.g., 1.1.1)</label>
+          <input type="text" id="in-version" value="1.1.1">
         </div>
         <div>
-          <label for="in-build">Version Code (e.g., 11)</label>
-          <input type="number" id="in-build" value="11">
+          <label for="in-build">Version Code (e.g., 12)</label>
+          <input type="number" id="in-build" value="12">
         </div>
         <div>
           <label for="in-url">APK Download URL</label>
-          <input type="text" id="in-url" value="https://github.com/JNR-Corporations/jnr-store/releases/download/v1.1.0/jnr-pdf-studio-1.1.0.apk">
+          <input type="text" id="in-url" value="https://github.com/JNR-Corporations/jnr-store/releases/download/v1.1.1/jnr-pdf-studio-1.1.1.apk">
         </div>
         <div>
           <label for="in-sha">SHA-256 Digest (run <code>sha256sum your-app.apk</code>)</label>
-          <input type="text" id="in-sha" value="449d4841262a10036a375935001e5159dba0339ddc71fccd401507f6a7e7fc01">
+          <input type="text" id="in-sha" value="24852c42443e18286a2983ac5168c34e93790aadb4e794116a444c30ac49a59d">
         </div>
         <div>
           <label for="in-notes">Changelog / What's New</label>
@@ -462,6 +504,18 @@
 </div>
 
 <script>
+  (function() {
+    try {
+      const urlParams = new URLSearchParams(window.location.search);
+      const theme = urlParams.get('theme');
+      if (theme === 'dark') {
+        document.documentElement.classList.add('dark-theme');
+      } else if (theme === 'light') {
+        document.documentElement.classList.add('light-theme');
+      }
+    } catch (_) {}
+  })();
+
   try {
     const manifestTag = document.getElementById('jnr-release-manifest');
     const release = JSON.parse(manifestTag.textContent);
