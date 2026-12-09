@@ -469,6 +469,9 @@
     </a>
 
     <div class="header-actions">
+        <button class="header-icon app-launch-btn" id="openInAppBtn" aria-label="Open in JNR App" title="Open in JNR App">
+            <svg><use href="#i-spark"></use></svg>
+        </button>
         <button class="header-icon notification-trigger" id="notificationsOpen" aria-label="Notifications" title="Notifications">
             <svg><use href="#i-spark"></use></svg>
             <i class="notification-dot" id="notificationDot"></i>
@@ -526,7 +529,7 @@
     <div class="drawer-footer">
         <span class="drawer-footer-mark">JNR</span>
         <span><b>JNR Corporations</b><small>Every page, made simple.</small></span>
-        <span class="drawer-version">v1.0.3</span>
+        <span class="drawer-version">v1.1.3</span>
     </div>
 </aside>
 
@@ -1168,6 +1171,12 @@
     window.JnrNotifyNativeApp('FAVORITES_UPDATED', { favorites: favorites });
   };
 
+  const originalRememberRecent = rememberRecent;
+  rememberRecent = function(title) {
+    originalRememberRecent(title);
+    window.JnrNotifyNativeApp('RECENTS_UPDATED', { recents: recents });
+  };
+
   document.addEventListener("click", event => {
     const link = event.target.closest("a[href]");
     if (link) {
@@ -1178,6 +1187,15 @@
       }
     }
   });
+
+  const openAppBtn = $("#openInAppBtn");
+  if (openAppBtn) {
+    openAppBtn.addEventListener("click", () => {
+      const path = window.location.pathname + window.location.search + window.location.hash;
+      const intentUrl = "intent://jnr-pdfs.vercel.app" + path + "#Intent;scheme=https;package=com.example.jnr_pdf_studio;end;";
+      window.location.href = intentUrl;
+    });
+  }
 
   console.info(`[JNR PDF Studio] ${tools.length} website tools loaded.`);
 })();
